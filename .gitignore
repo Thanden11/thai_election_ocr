@@ -1,4 +1,6 @@
 .env
+*.png
 .venv/
 __pycache__/
 *.pyc
+*.csv
